@@ -1,0 +1,2 @@
+Prefix plugins/JuliaATria/example/
+Plugin JuliaATria inputfile corrP.never.csv outputfile corrP.never.JuliaATria.noa

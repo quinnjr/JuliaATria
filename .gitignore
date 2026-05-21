@@ -1,0 +1,6 @@
+*.pyc
+__pycache__/
+example/corrP.never.JuliaATria.noa
+example/pluma_output.txt
+example/diff_output.txt
+*.actual
